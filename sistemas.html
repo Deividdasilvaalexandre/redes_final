@@ -1,0 +1,2136 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+    <title>Redes e Protocolos Industriais</title>
+</head>
+<body>
+
+<header>
+    <button class="menu-btn" id="menu-btn">☰</button>
+
+    <nav id="menu">
+        <a href="index.html">Introdução</a>
+        <a href="sistemas.html">Sistemas</a>
+    </nav>
+</header>
+
+<main class="pagina-sistemas">
+
+    <section class="sistemas-hero">
+        <p class="etiqueta">REDES DE COMUNICAÇÃO</p>
+        <h1>Redes e Protocolos Industriais</h1>
+        <p>
+            Conheça as tecnologias responsáveis por conectar sensores,
+            instrumentos, controladores, máquinas e sistemas de supervisão.
+            Entenda como cada rede funciona e por que existem diferentes
+            soluções para diferentes necessidades industriais.
+        </p>
+    </section>
+
+    <section class="guia-leitura">
+        <h2>Antes de começar: como diferenciar as redes?</h2>
+
+        <p>
+            Uma rede de comunicação é formada por regras e meios que permitem
+            que equipamentos troquem informações. Entretanto, nem toda
+            tecnologia representa a mesma parte dessa comunicação.
+        </p>
+
+        <div class="conceitos-grid">
+
+            <article class="conceito-card">
+                <h3>Barramento (Bus)</h3>
+                <p>
+                    É uma forma de organizar a comunicação em que vários
+                    dispositivos compartilham um meio de transmissão.
+                    O termo também aparece no nome de diversas tecnologias.
+                </p>
+            </article>
+
+            <article class="conceito-card">
+                <h3>Fieldbus</h3>
+                <p>
+                    É uma denominação geral para redes digitais utilizadas
+                    no campo industrial, conectando instrumentos, sensores,
+                    atuadores e controladores.
+                </p>
+            </article>
+
+            <article class="conceito-card">
+                <h3>Protocolo</h3>
+                <p>
+                    É o conjunto de regras que define como os dispositivos
+                    identificam, organizam, enviam e recebem informações.
+                </p>
+            </article>
+
+            <article class="conceito-card">
+                <h3>Meio físico</h3>
+                <p>
+                    É o caminho utilizado para transportar os dados, como
+                    cabos de cobre, fibra óptica ou ondas de rádio.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="aviso-conceito">
+            <strong>Não confunda:</strong>
+            Fieldbus não é o nome de um único protocolo. PROFIBUS e
+            Foundation Fieldbus são tecnologias específicas de comunicação
+            industrial. Da mesma forma, Modbus RTU e Modbus TCP são versões
+            diferentes da família Modbus.
+        </div>
+    </section>
+
+    <section class="indice-sistemas">
+        <h2>Grupos de tecnologias</h2>
+        <p>Escolha um grupo para ir diretamente ao conteúdo.</p>
+
+        <div class="indice-links">
+            <a href="#ethernet-industrial">Ethernet industrial</a>
+            <a href="#fieldbus">Redes de campo</a>
+            <a href="#can">Redes baseadas em CAN</a>
+            <a href="#sensores">Sensores e instrumentos</a>
+            <a href="#integracao">Integração de dados</a>
+            <a href="#meios">Meios de transmissão</a>
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- ETHERNET INDUSTRIAL -->
+    <!-- ===================================== -->
+
+    <section class="grupo-sistemas" id="ethernet-industrial">
+
+        <div class="titulo-grupo">
+            <p class="etiqueta">GRUPO 01</p>
+            <h2>Ethernet Industrial</h2>
+            <p>
+                São tecnologias que utilizam a infraestrutura Ethernet
+                para permitir a comunicação entre controladores,
+                dispositivos de campo e sistemas industriais.
+                Apesar de compartilharem a base Ethernet, possuem
+                diferenças importantes na organização do tráfego e
+                no comportamento em tempo real.
+            </p>
+        </div>
+
+        <div class="carrossel-comparativo" data-carousel>
+            <div class="carrossel-topo">
+                <h3>Compare rapidamente</h3>
+                <span class="contador-carrossel"></span>
+            </div>
+
+            <div class="carrossel-faixa">
+
+                <article class="comparacao-card">
+                    <span>01</span>
+                    <h3>PROFINET</h3>
+                    <p>
+                        Comunicação industrial baseada em Ethernet,
+                        muito utilizada para conectar CLPs, remotas,
+                        inversores e dispositivos de campo.
+                    </p>
+                    <small>Ênfase: comunicação industrial em tempo real.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>02</span>
+                    <h3>EtherNet/IP</h3>
+                    <p>
+                        Utiliza Ethernet e o protocolo CIP para
+                        organizar a troca de informações entre
+                        equipamentos industriais.
+                    </p>
+                    <small>Ênfase: integração de dispositivos e dados CIP.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>03</span>
+                    <h3>EtherCAT</h3>
+                    <p>
+                        Rede Ethernet desenvolvida para comunicação
+                        extremamente rápida e sincronizada, especialmente
+                        em aplicações de movimento.
+                    </p>
+                    <small>Ênfase: velocidade e sincronismo.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>04</span>
+                    <h3>CC-Link IE</h3>
+                    <p>
+                        Evolução da família CC-Link para Ethernet
+                        industrial, com versões voltadas à comunicação
+                        de alta velocidade e integração de sistemas.
+                    </p>
+                    <small>Ênfase: comunicação de alta velocidade.</small>
+                </article>
+
+            </div>
+
+            <div class="controles-carrossel">
+                <button type="button" class="carrossel-anterior">‹</button>
+                <button type="button" class="carrossel-proximo">›</button>
+            </div>
+        </div>
+
+        <div class="tecnologias-lista">
+
+            <article class="tecnologia">
+                <h3>PROFINET</h3>
+                <p class="resumo-tecnologia">
+                    Tecnologia de Ethernet industrial utilizada para
+                    comunicação entre CLPs, sensores, atuadores,
+                    inversores e sistemas de automação.
+                </p>
+
+                <details>
+                    <summary>Entender como o PROFINET funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        O PROFINET é um padrão de comunicação industrial
+                        baseado em Ethernet. Ele permite que um controlador,
+                        como um CLP, troque dados com dispositivos distribuídos
+                        pela máquina ou pela instalação.
+                    </p>
+
+                    <p>
+                        Por exemplo, um CLP pode receber informações de
+                        sensores, comandar válvulas pneumáticas e enviar
+                        referências de velocidade para inversores utilizando
+                        a mesma infraestrutura de rede.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        O controlador organiza a troca de dados com os
+                        dispositivos configurados na rede. As informações
+                        de entradas e saídas podem ser atualizadas
+                        ciclicamente, permitindo que o CLP acompanhe
+                        continuamente o estado dos equipamentos.
+                    </p>
+
+                    <p>
+                        O PROFINET possui diferentes classes de comunicação.
+                        O RT atende aplicações convencionais de tempo real.
+                        O IRT é destinado a aplicações que exigem sincronismo
+                        mais rigoroso, como controle de movimento.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza infraestrutura Ethernet.</li>
+                        <li>Emprega cabos de cobre e também fibra óptica.</li>
+                        <li>É comum encontrar conexões RJ45 industriais.</li>
+                        <li>Suporta topologias como estrela, linha e anel, conforme a instalação.</li>
+                        <li>O PROFINET RT utiliza comunicação em tempo real.</li>
+                        <li>O PROFINET IRT oferece sincronismo para aplicações mais exigentes.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Linhas de produção, máquinas automatizadas,
+                        ilhas de válvulas, inversores, sistemas de
+                        transporte e células robotizadas.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        Sua característica principal é combinar a
+                        infraestrutura Ethernet com mecanismos próprios
+                        para comunicação industrial em tempo real.
+                        Não deve ser confundido com EtherNet/IP:
+                        ambos utilizam Ethernet, mas possuem protocolos
+                        e formas de organização diferentes.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>EtherNet/IP</h3>
+                <p class="resumo-tecnologia">
+                    Protocolo industrial que utiliza Ethernet e a
+                    arquitetura CIP para comunicação entre equipamentos.
+                </p>
+
+                <details>
+                    <summary>Entender como o EtherNet/IP funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        EtherNet/IP significa Ethernet Industrial Protocol.
+                        É uma tecnologia promovida pela ODVA e baseada
+                        no Common Industrial Protocol (CIP).
+                    </p>
+
+                    <p>
+                        O CIP define objetos e serviços utilizados para
+                        representar e acessar informações de dispositivos,
+                        como entradas, saídas, parâmetros e diagnósticos.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        A tecnologia utiliza dois tipos importantes de
+                        comunicação. As mensagens explícitas são usadas
+                        para configuração, diagnóstico e leitura de
+                        informações sob demanda.
+                    </p>
+
+                    <p>
+                        Já as mensagens implícitas são utilizadas para
+                        a troca de dados de entrada e saída em intervalos
+                        definidos. Elas normalmente utilizam UDP para
+                        reduzir a sobrecarga da comunicação.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza Ethernet e TCP/IP.</li>
+                        <li>Utiliza o protocolo de aplicação CIP.</li>
+                        <li>Mensagens explícitas geralmente utilizam TCP.</li>
+                        <li>Mensagens implícitas de I/O geralmente utilizam UDP.</li>
+                        <li>Pode utilizar mecanismos de sincronização, como CIP Sync.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Máquinas industriais, CLPs, inversores,
+                        dispositivos de I/O, robôs e sistemas de
+                        automação que utilizam o ecossistema CIP.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        Sua identidade está no uso do CIP sobre Ethernet.
+                        Embora tenha uma infraestrutura semelhante à do
+                        PROFINET, não utiliza a mesma organização de
+                        comunicação.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>EtherCAT</h3>
+                <p class="resumo-tecnologia">
+                    Tecnologia Ethernet industrial voltada a ciclos
+                    rápidos de comunicação e sincronização de dispositivos.
+                </p>
+
+                <details>
+                    <summary>Entender como o EtherCAT funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        EtherCAT é uma tecnologia de Ethernet industrial
+                        desenvolvida para aplicações que exigem atualização
+                        rápida de dados e sincronismo entre vários dispositivos.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        O mestre envia um quadro que passa pelos dispositivos
+                        da rede. Cada equipamento pode ler ou inserir seus
+                        dados enquanto o quadro percorre a sequência.
+                        Dessa forma, vários dispositivos são atendidos
+                        durante uma mesma passagem do quadro.
+                    </p>
+
+                    <p>
+                        Esse método reduz o tempo necessário para coletar
+                        e distribuir informações entre os equipamentos.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza quadros Ethernet próprios do EtherCAT.</li>
+                        <li>É comum operar sobre Ethernet de 100 Mbps.</li>
+                        <li>Permite topologias em linha, árvore e estrela com os dispositivos adequados.</li>
+                        <li>Utiliza relógios distribuídos para sincronização.</li>
+                        <li>É adequado a aplicações de controle de movimento.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Máquinas CNC, robótica, servomotores, equipamentos
+                        de alta velocidade e linhas que precisam coordenar
+                        vários eixos.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        Seu mecanismo de processamento dos quadros e os
+                        relógios distribuídos são características centrais.
+                        Não é apenas uma Ethernet convencional utilizada
+                        para transmitir mensagens.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>CC-Link e CC-Link IE</h3>
+                <p class="resumo-tecnologia">
+                    Família de redes industriais que possui uma versão
+                    clássica e versões baseadas em Ethernet industrial.
+                </p>
+
+                <details>
+                    <summary>Entender como o CC-Link funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        CC-Link é uma família de redes de comunicação
+                        industrial. A versão clássica utiliza uma
+                        estrutura de barramento serial, enquanto
+                        CC-Link IE utiliza Ethernet industrial.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        No CC-Link clássico, a comunicação cíclica
+                        permite atualizar automaticamente dados de
+                        entradas e saídas dos dispositivos.
+                    </p>
+
+                    <p>
+                        Também existe a comunicação transitória,
+                        utilizada para solicitações específicas,
+                        como diagnósticos, configuração e leitura
+                        de parâmetros.
+                    </p>
+
+                    <p>
+                        Nas versões CC-Link IE, a comunicação utiliza
+                        infraestrutura Ethernet, com diferentes
+                        recursos conforme a versão.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Possui versões clássicas e versões Ethernet.</li>
+                        <li>O CC-Link clássico utiliza comunicação serial.</li>
+                        <li>O CC-Link IE utiliza infraestrutura Ethernet.</li>
+                        <li>Possui comunicação cíclica e comunicação por mensagens.</li>
+                        <li>O CC-Link IE TSN incorpora recursos de redes sensíveis ao tempo.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Máquinas, robôs, linhas de produção,
+                        controladores e equipamentos de automação.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        O nome CC-Link representa uma família.
+                        É importante não confundir o CC-Link clássico
+                        com CC-Link IE: eles não possuem a mesma
+                        infraestrutura física.
+                    </p>
+                </details>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- REDES DE CAMPO -->
+    <!-- ===================================== -->
+
+    <section class="grupo-sistemas" id="fieldbus">
+
+        <div class="titulo-grupo">
+            <p class="etiqueta">GRUPO 02</p>
+            <h2>Redes de campo e instrumentação</h2>
+            <p>
+                Essas tecnologias foram desenvolvidas para conectar
+                equipamentos instalados diretamente no processo industrial.
+                São utilizadas em sensores, transmissores, válvulas e
+                instrumentos de medição.
+            </p>
+        </div>
+
+        <div class="carrossel-comparativo" data-carousel>
+            <div class="carrossel-topo">
+                <h3>Compare rapidamente</h3>
+                <span class="contador-carrossel"></span>
+            </div>
+
+            <div class="carrossel-faixa">
+
+                <article class="comparacao-card">
+                    <span>01</span>
+                    <h3>PROFIBUS DP</h3>
+                    <p>
+                        Comunicação rápida entre CLPs e dispositivos
+                        de campo, como remotas, inversores e módulos de I/O.
+                    </p>
+                    <small>Ênfase: automação de máquinas e dispositivos.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>02</span>
+                    <h3>PROFIBUS PA</h3>
+                    <p>
+                        Variante voltada a instrumentos de processo,
+                        permitindo comunicação e alimentação pelo mesmo par.
+                    </p>
+                    <small>Ênfase: instrumentação de processos.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>03</span>
+                    <h3>Foundation Fieldbus</h3>
+                    <p>
+                        Rede de campo voltada à instrumentação e ao
+                        controle distribuído de processos industriais.
+                    </p>
+                    <small>Ênfase: controle e instrumentação de processo.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>04</span>
+                    <h3>HART</h3>
+                    <p>
+                        Permite comunicação digital junto ao sinal
+                        analógico de 4 a 20 mA.
+                    </p>
+                    <small>Ênfase: comunicação com instrumentos.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>05</span>
+                    <h3>WirelessHART</h3>
+                    <p>
+                        Versão sem fio da tecnologia HART, utilizada
+                        para conectar instrumentos sem cabeamento de sinal.
+                    </p>
+                    <small>Ênfase: instrumentação sem fio.</small>
+                </article>
+
+            </div>
+
+            <div class="controles-carrossel">
+                <button type="button" class="carrossel-anterior">‹</button>
+                <button type="button" class="carrossel-proximo">›</button>
+            </div>
+        </div>
+
+        <div class="tecnologias-lista">
+
+            <article class="tecnologia">
+                <h3>PROFIBUS DP</h3>
+                <p class="resumo-tecnologia">
+                    Rede serial industrial utilizada principalmente
+                    para comunicação rápida entre controladores e
+                    dispositivos descentralizados.
+                </p>
+
+                <details>
+                    <summary>Entender como o PROFIBUS DP funciona</summary>
+
+                    <h4>O que significa DP?</h4>
+                    <p>
+                        DP significa Decentralized Peripherals.
+                        O PROFIBUS DP foi desenvolvido para conectar
+                        controladores a dispositivos periféricos,
+                        como módulos de entradas e saídas, inversores
+                        e equipamentos de campo.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        É comum utilizar o modelo mestre-escravo.
+                        O mestre, geralmente o CLP, controla a
+                        comunicação e consulta os dispositivos
+                        escravos para atualizar os dados de processo.
+                    </p>
+
+                    <p>
+                        Quando existem vários mestres, pode ser
+                        utilizada a passagem de token para organizar
+                        o acesso ao meio entre eles.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza principalmente RS-485.</li>
+                        <li>Utiliza par trançado blindado.</li>
+                        <li>É comum a topologia em barramento linear.</li>
+                        <li>Possui resistores de terminação nas extremidades.</li>
+                        <li>As velocidades podem chegar a 12 Mbps.</li>
+                        <li>O cabo não fornece, normalmente, a alimentação dos dispositivos.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        CLPs, módulos remotos de I/O, inversores,
+                        máquinas industriais e sistemas de manufatura.
+                    </p>
+
+                    <h4>O que o diferencia do PROFIBUS PA?</h4>
+                    <p>
+                        O DP é voltado à comunicação rápida com
+                        dispositivos periféricos. O PA é voltado
+                        à instrumentação de processos, utilizando
+                        uma camada física diferente e permitindo
+                        alimentação dos instrumentos pelo barramento.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>PROFIBUS PA</h3>
+                <p class="resumo-tecnologia">
+                    Variante do PROFIBUS desenvolvida para conectar
+                    instrumentos utilizados em processos industriais.
+                </p>
+
+                <details>
+                    <summary>Entender como o PROFIBUS PA funciona</summary>
+
+                    <h4>O que significa PA?</h4>
+                    <p>
+                        PA significa Process Automation. É utilizado
+                        em processos como produção química, petroquímica,
+                        tratamento de água e controle de tanques.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        O PROFIBUS PA utiliza a camada física MBP
+                        (Manchester Bus Powered). Os dados digitais
+                        e a alimentação elétrica dos instrumentos
+                        podem compartilhar o mesmo par de fios.
+                    </p>
+
+                    <p>
+                        Sua comunicação lógica mantém a identidade
+                        PROFIBUS. Em muitas instalações, um acoplador
+                        ou link DP/PA conecta o segmento PA à rede DP,
+                        adaptando as características físicas e a
+                        velocidade entre os segmentos.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza par trançado específico para o segmento PA.</li>
+                        <li>Opera a 31,25 kbit/s.</li>
+                        <li>Permite alimentação e comunicação pelo mesmo par.</li>
+                        <li>Suporta topologias com tronco e derivações.</li>
+                        <li>Pode ser projetado para áreas com atmosferas explosivas, conforme as normas e a instalação.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Transmissores de pressão, temperatura, vazão,
+                        nível e outros instrumentos de processo.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        A principal diferença em relação ao DP está
+                        na camada física e no tipo de aplicação.
+                        O PA foi pensado para instrumentação de
+                        processo e pode alimentar os instrumentos
+                        pelo próprio barramento.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>Foundation Fieldbus</h3>
+                <p class="resumo-tecnologia">
+                    Tecnologia de comunicação digital para
+                    instrumentação e controle de processos industriais.
+                </p>
+
+                <details>
+                    <summary>Entender como o Foundation Fieldbus funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        Foundation Fieldbus é uma tecnologia de
+                        comunicação voltada à automação de processos.
+                        Ela permite conectar instrumentos e também
+                        distribuir determinadas funções de controle
+                        entre os dispositivos da rede.
+                    </p>
+
+                    <h4>H1 e HSE: qual é a diferença?</h4>
+                    <p>
+                        A tecnologia possui duas partes importantes.
+                        O H1 é utilizado no nível de campo, conectando
+                        instrumentos por um barramento de baixa velocidade.
+                    </p>
+
+                    <p>
+                        O HSE utiliza Ethernet de alta velocidade
+                        para integrar equipamentos e segmentos
+                        de comunicação.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        No H1, os dispositivos compartilham o meio
+                        de comunicação e podem participar de funções
+                        de controle distribuído. A rede organiza
+                        a comunicação por meio de escalonamento
+                        e sincronização.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>H1 utiliza a camada física de 31,25 kbit/s.</li>
+                        <li>HSE utiliza infraestrutura Ethernet.</li>
+                        <li>Permite comunicação entre instrumentos digitais.</li>
+                        <li>Pode executar blocos funcionais nos próprios dispositivos.</li>
+                        <li>É voltado principalmente a processos contínuos.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Refinarias, indústrias químicas, instalações
+                        de processo e sistemas de instrumentação.
+                    </p>
+
+                    <h4>O que o diferencia do PROFIBUS PA?</h4>
+                    <p>
+                        Ambos podem utilizar uma camada física semelhante
+                        no campo, mas são protocolos diferentes.
+                        Foundation Fieldbus possui sua própria arquitetura
+                        de comunicação e recursos de controle distribuído.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>HART</h3>
+                <p class="resumo-tecnologia">
+                    Protocolo utilizado para comunicação digital com
+                    instrumentos que também trabalham com sinal analógico.
+                </p>
+
+                <details>
+                    <summary>Entender como o HART funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        HART significa Highway Addressable Remote Transducer.
+                        É utilizado principalmente em instrumentos de
+                        medição e controle de processos.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Sua característica mais conhecida é permitir
+                        que a comunicação digital seja transmitida
+                        sobreposta ao sinal analógico de 4 a 20 mA.
+                    </p>
+
+                    <p>
+                        Assim, o sinal analógico pode representar a
+                        variável de processo, enquanto a comunicação
+                        digital permite acessar informações adicionais,
+                        como identificação, configuração e diagnóstico
+                        do instrumento.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza sinal analógico de 4 a 20 mA em sua aplicação tradicional.</li>
+                        <li>Sobrepõe comunicação digital por modulação FSK.</li>
+                        <li>Permite parametrização e diagnóstico remoto.</li>
+                        <li>É amplamente utilizado em instrumentação.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Transmissores de pressão, vazão, temperatura
+                        e nível, além de válvulas de controle.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        O HART não substitui simplesmente o sinal
+                        analógico: ele permite acrescentar comunicação
+                        digital ao circuito de 4 a 20 mA.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>WirelessHART</h3>
+                <p class="resumo-tecnologia">
+                    Tecnologia sem fio desenvolvida para comunicação
+                    digital com instrumentos de processo.
+                </p>
+
+                <details>
+                    <summary>Entender como o WirelessHART funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        WirelessHART é uma extensão sem fio da
+                        tecnologia HART. Foi desenvolvida para
+                        permitir a comunicação com instrumentos
+                        sem a necessidade de um cabo de comunicação
+                        dedicado até cada equipamento.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Os dispositivos formam uma rede sem fio
+                        organizada, na qual os dados são encaminhados
+                        por uma infraestrutura de comunicação e
+                        podem chegar a um gateway conectado ao
+                        sistema de controle.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza comunicação sem fio na faixa de 2,4 GHz.</li>
+                        <li>Utiliza a norma IEEE 802.15.4 como base física.</li>
+                        <li>Possui mecanismos de segurança e organização da rede.</li>
+                        <li>Pode utilizar caminhos alternativos para encaminhar mensagens.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Monitoramento de tanques, tubulações,
+                        instalações extensas e pontos de medição
+                        de difícil cabeamento.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        A principal diferença é a comunicação sem fio.
+                        O HART tradicional é frequentemente associado
+                        ao circuito cabeado de 4 a 20 mA; o WirelessHART
+                        utiliza uma rede de rádio própria.
+                    </p>
+                </details>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- REDES BASEADAS EM CAN -->
+    <!-- ===================================== -->
+
+    <section class="grupo-sistemas" id="can">
+
+        <div class="titulo-grupo">
+            <p class="etiqueta">GRUPO 03</p>
+            <h2>Redes baseadas em CAN</h2>
+            <p>
+                CAN é uma tecnologia de comunicação serial originalmente
+                desenvolvida para ambientes que precisam trocar mensagens
+                entre vários módulos de forma confiável. Algumas redes
+                industriais utilizam essa base e acrescentam suas próprias
+                regras de comunicação.
+            </p>
+        </div>
+
+        <div class="carrossel-comparativo" data-carousel>
+            <div class="carrossel-topo">
+                <h3>Compare rapidamente</h3>
+                <span class="contador-carrossel"></span>
+            </div>
+
+            <div class="carrossel-faixa">
+
+                <article class="comparacao-card">
+                    <span>01</span>
+                    <h3>DeviceNet</h3>
+                    <p>
+                        Rede industrial baseada em CAN, utilizada
+                        para conectar sensores, atuadores e módulos
+                        de automação.
+                    </p>
+                    <small>Ênfase: dispositivos de campo.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>02</span>
+                    <h3>CANopen</h3>
+                    <p>
+                        Protocolo de comunicação baseado em CAN,
+                        com organização padronizada dos dados e
+                        dos dispositivos.
+                    </p>
+                    <small>Ênfase: interoperabilidade e controle de dispositivos.</small>
+                </article>
+
+            </div>
+
+            <div class="controles-carrossel">
+                <button type="button" class="carrossel-anterior">‹</button>
+                <button type="button" class="carrossel-proximo">›</button>
+            </div>
+        </div>
+
+        <div class="tecnologias-lista">
+
+            <article class="tecnologia">
+                <h3>DeviceNet</h3>
+                <p class="resumo-tecnologia">
+                    Rede industrial baseada em CAN, desenvolvida
+                    para comunicação entre controladores e
+                    dispositivos de campo.
+                </p>
+
+                <details>
+                    <summary>Entender como o DeviceNet funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        DeviceNet é uma rede industrial baseada
+                        na tecnologia CAN. Foi desenvolvida para
+                        conectar dispositivos como sensores,
+                        atuadores, módulos de I/O e inversores.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Os dispositivos compartilham o barramento
+                        CAN. As mensagens são identificadas por
+                        identificadores, que também participam
+                        da prioridade de acesso ao meio.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Baseada na tecnologia CAN.</li>
+                        <li>Utiliza cabo próprio com pares para dados e alimentação.</li>
+                        <li>Permite topologia de tronco e derivações.</li>
+                        <li>Utiliza conectores industriais específicos.</li>
+                        <li>Possui resistores de terminação nas extremidades do barramento.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Sensores, atuadores, módulos de entradas
+                        e saídas, inversores e máquinas industriais.
+                    </p>
+
+                    <h4>O que o diferencia do CANopen?</h4>
+                    <p>
+                        Ambos utilizam CAN como base física e de
+                        comunicação, mas DeviceNet e CANopen possuem
+                        camadas de aplicação e organização de dados
+                        diferentes.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>CANopen</h3>
+                <p class="resumo-tecnologia">
+                    Protocolo baseado em CAN que padroniza a forma
+                    como dispositivos compartilham dados e comandos.
+                </p>
+
+                <details>
+                    <summary>Entender como o CANopen funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        CANopen é um protocolo de comunicação baseado
+                        na rede CAN. Ele define uma estrutura organizada
+                        para identificar dispositivos, acessar parâmetros
+                        e trocar dados de processo.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Um dos elementos centrais é o dicionário de objetos,
+                        que organiza as informações de cada dispositivo.
+                        A rede pode utilizar mensagens PDO para dados
+                        de processo e SDO para configuração e acesso
+                        a parâmetros.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Baseado na tecnologia CAN.</li>
+                        <li>Utiliza identificadores de mensagens CAN.</li>
+                        <li>Organiza dados por meio de um dicionário de objetos.</li>
+                        <li>Utiliza PDO para dados de processo.</li>
+                        <li>Utiliza SDO para configuração e parametrização.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Acionamentos, motores, sistemas embarcados,
+                        máquinas e equipamentos de automação.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        O CAN é a base da comunicação. O CANopen
+                        acrescenta regras e estruturas para que
+                        dispositivos de diferentes fabricantes
+                        possam trocar dados de maneira padronizada.
+                    </p>
+                </details>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- SENSORES E INSTRUMENTOS -->
+    <!-- ===================================== -->
+
+    <section class="grupo-sistemas" id="sensores">
+
+        <div class="titulo-grupo">
+            <p class="etiqueta">GRUPO 04</p>
+            <h2>Comunicação de sensores e instrumentos</h2>
+            <p>
+                Algumas tecnologias são voltadas a uma parte específica
+                da automação: conectar sensores e instrumentos, obter
+                dados de diagnóstico e facilitar a parametrização.
+            </p>
+        </div>
+
+        <div class="carrossel-comparativo" data-carousel>
+            <div class="carrossel-topo">
+                <h3>Compare rapidamente</h3>
+                <span class="contador-carrossel"></span>
+            </div>
+
+            <div class="carrossel-faixa">
+
+                <article class="comparacao-card">
+                    <span>01</span>
+                    <h3>IO-Link</h3>
+                    <p>
+                        Comunicação digital ponto a ponto entre
+                        um mestre e um sensor ou atuador.
+                    </p>
+                    <small>Ênfase: sensores inteligentes e parametrização.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>02</span>
+                    <h3>HART</h3>
+                    <p>
+                        Comunicação digital sobreposta ao sinal
+                        analógico de instrumentos de processo.
+                    </p>
+                    <small>Ênfase: dados e diagnóstico de instrumentos.</small>
+                </article>
+
+            </div>
+
+            <div class="controles-carrossel">
+                <button type="button" class="carrossel-anterior">‹</button>
+                <button type="button" class="carrossel-proximo">›</button>
+            </div>
+        </div>
+
+        <div class="tecnologias-lista">
+
+            <article class="tecnologia">
+                <h3>IO-Link</h3>
+                <p class="resumo-tecnologia">
+                    Tecnologia de comunicação ponto a ponto que
+                    conecta sensores e atuadores a um mestre IO-Link.
+                </p>
+
+                <details>
+                    <summary>Entender como o IO-Link funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        IO-Link é uma tecnologia de comunicação
+                        padronizada para conectar sensores e atuadores
+                        a um mestre. Ela permite trocar dados de
+                        processo, diagnósticos e parâmetros.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Cada dispositivo IO-Link é conectado
+                        individualmente a uma porta do mestre.
+                        O mestre reúne as informações e as encaminha
+                        ao controlador por uma rede superior,
+                        como PROFINET ou EtherNet/IP.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>É uma comunicação ponto a ponto.</li>
+                        <li>Não é um barramento multidrop convencional.</li>
+                        <li>Utiliza conexão de três ou cinco condutores, conforme a aplicação.</li>
+                        <li>Permite transmitir dados de processo e diagnóstico.</li>
+                        <li>Permite parametrizar dispositivos remotamente.</li>
+                        <li>Possui alcance típico de até 20 metros entre dispositivo e mestre.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Sensores fotoelétricos, sensores de proximidade,
+                        sensores de pressão, medidores e atuadores.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        O IO-Link não conecta vários sensores em
+                        um único barramento compartilhado. Cada
+                        dispositivo possui sua própria conexão
+                        com uma porta do mestre.
+                    </p>
+                </details>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- INTEGRAÇÃO DE DADOS -->
+    <!-- ===================================== -->
+
+    <section class="grupo-sistemas" id="integracao">
+
+        <div class="titulo-grupo">
+            <p class="etiqueta">GRUPO 05</p>
+            <h2>Integração e comunicação de dados</h2>
+            <p>
+                Essas tecnologias permitem compartilhar informações
+                entre equipamentos, CLPs, sistemas supervisórios,
+                computadores, servidores e aplicações de gestão.
+                Nem todas foram desenvolvidas para controlar máquinas
+                em tempo real.
+            </p>
+        </div>
+
+        <div class="carrossel-comparativo" data-carousel>
+            <div class="carrossel-topo">
+                <h3>Compare rapidamente</h3>
+                <span class="contador-carrossel"></span>
+            </div>
+
+            <div class="carrossel-faixa">
+
+                <article class="comparacao-card">
+                    <span>01</span>
+                    <h3>Modbus RTU</h3>
+                    <p>
+                        Versão serial do Modbus, utilizada para
+                        comunicação entre dispositivos por meio
+                        de conexões como RS-485.
+                    </p>
+                    <small>Ênfase: comunicação serial simples.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>02</span>
+                    <h3>Modbus TCP</h3>
+                    <p>
+                        Versão do Modbus que utiliza Ethernet
+                        e TCP/IP para trocar informações entre
+                        dispositivos e sistemas.
+                    </p>
+                    <small>Ênfase: comunicação sobre redes IP.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>03</span>
+                    <h3>MQTT</h3>
+                    <p>
+                        Protocolo leve de mensagens baseado
+                        no modelo publicação e assinatura.
+                    </p>
+                    <small>Ênfase: telemetria e IIoT.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>04</span>
+                    <h3>OPC UA</h3>
+                    <p>
+                        Arquitetura de comunicação que organiza
+                        dados industriais e facilita a integração
+                        entre sistemas.
+                    </p>
+                    <small>Ênfase: interoperabilidade e informação estruturada.</small>
+                </article>
+
+            </div>
+
+            <div class="controles-carrossel">
+                <button type="button" class="carrossel-anterior">‹</button>
+                <button type="button" class="carrossel-proximo">›</button>
+            </div>
+        </div>
+
+        <div class="tecnologias-lista">
+
+            <article class="tecnologia tecnologia-modbus">
+                <h3>Modbus RTU</h3>
+                <p class="resumo-tecnologia">
+                    Protocolo serial utilizado para troca de dados entre
+                    dispositivos industriais, normalmente por meio de RS-485.
+                </p>
+
+                <details>
+                    <summary>Entender como o Modbus RTU funciona</summary>
+
+                    <div class="modbus-introducao">
+                        <p>
+                            Modbus RTU é uma modalidade da família Modbus que
+                            organiza a comunicação industrial em mensagens
+                            binárias. É comum em medidores de energia,
+                            inversores de frequência, controladores de
+                            temperatura, CLPs e instrumentos de campo.
+                        </p>
+                        <p>
+                            Na configuração serial tradicional, um mestre
+                            inicia as solicitações e os dispositivos escravos
+                            respondem quando são chamados. O protocolo define
+                            como endereçar os equipamentos, identificar a
+                            operação, organizar os dados e verificar erros.
+                        </p>
+                    </div>
+
+                    <h4>1. Estrutura física e cabeamento</h4>
+                    <h5>Meio de transmissão</h5>
+                    <p>
+                        A instalação mais comum utiliza um par de fios
+                        trançados, preferencialmente blindado (STP), adequado
+                        à comunicação diferencial RS-485. É comum utilizar
+                        cabo com impedância característica próxima de 120 Ω,
+                        compatível com a terminação da linha. A bitola, a
+                        capacitância e a qualidade do cabo também influenciam
+                        a distância e a velocidade que a rede consegue manter.
+                    </p>
+
+                    <h5>Topologia da rede</h5>
+                    <p>
+                        Em RS-485 de dois fios, a recomendação é utilizar uma
+                        linha principal em cadeia (daisy chain), conectando os
+                        equipamentos ao longo do mesmo par. Derivações (stubs)
+                        devem ser curtas, pois ramificações longas podem causar
+                        reflexões e prejudicar a comunicação. Evite montar uma
+                        estrela passiva com vários cabos longos saindo de um
+                        único ponto.
+                    </p>
+                    <div class="modbus-diagrama" role="img" aria-label="Exemplo de topologia em linha RS-485">
+                        <div class="modbus-no">Mestre</div>
+                        <span class="modbus-linha"></span>
+                        <div class="modbus-no">Escravo 1</div>
+                        <span class="modbus-linha"></span>
+                        <div class="modbus-no">Escravo 2</div>
+                        <span class="modbus-linha"></span>
+                        <div class="modbus-no">Escravo 3</div>
+                    </div>
+                    <p class="modbus-legenda">
+                        Representação simplificada: os dispositivos compartilham
+                        a mesma linha de comunicação; a terminação fica nas duas
+                        extremidades físicas do barramento.
+                    </p>
+
+                    <h5>Conectores e ligações</h5>
+                    <p>
+                        Em painéis industriais são comuns bornes de parafuso
+                        ou mola. Alguns equipamentos utilizam conectores DB9,
+                        RJ45 ou conectores circulares. Não existe um único
+                        pinout universal para todos esses conectores em Modbus
+                        RTU: consulte o manual do fabricante para identificar
+                        os terminais D+/D−, A/B e referência de sinal.
+                    </p>
+                    <div class="modbus-aviso">
+                        <strong>Atenção à identificação A/B:</strong>
+                        fabricantes diferentes podem utilizar convenções de
+                        nomenclatura distintas. Não conecte os fios apenas
+                        pelo nome A ou B; confira a polaridade indicada no
+                        manual do equipamento e mantenha a mesma convenção
+                        em toda a instalação.
+                    </div>
+
+                    <h5>RS-485 e RS-232: diferenças físicas</h5>
+                    <div class="modbus-tabela-wrap">
+                        <table class="modbus-tabela">
+                            <thead><tr><th>Característica</th><th>RS-485</th><th>RS-232</th></tr></thead>
+                            <tbody>
+                                <tr><td>Conexão típica</td><td>Multiponto, vários dispositivos no mesmo barramento</td><td>Ponto a ponto</td></tr>
+                                <tr><td>Sinal</td><td>Diferencial, por par de fios</td><td>Referenciado a um terra comum</td></tr>
+                                <tr><td>Duplex</td><td>Dois fios: normalmente half-duplex</td><td>Geralmente full-duplex com TX e RX separados</td></tr>
+                                <tr><td>Aplicação</td><td>Redes seriais industriais com vários nós</td><td>Ligação serial direta entre dois equipamentos</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>
+                        RS-485 e RS-232 definem características elétricas da
+                        interface serial, não o conteúdo das mensagens Modbus.
+                        O Modbus RTU pode ser transportado por uma ou outra
+                        interface, desde que os equipamentos sejam compatíveis.
+                    </p>
+
+                    <h4>2. Interface elétrica e transmissão</h4>
+                    <h5>Sinal diferencial RS-485</h5>
+                    <p>
+                        No RS-485, o receptor interpreta a diferença de tensão
+                        entre os dois condutores do par. Como o sinal útil é
+                        diferencial, interferências semelhantes induzidas nos
+                        dois fios tendem a ser rejeitadas pelo receptor. Isso
+                        favorece a utilização em ambientes industriais com
+                        motores, contatores e inversores, mas não elimina a
+                        necessidade de instalação correta.
+                    </p>
+                    <ul>
+                        <li>Em uma rede de dois fios, a comunicação é normalmente half-duplex: transmitir e receber ocorre em momentos diferentes.</li>
+                        <li>O par de dados não deve ser utilizado como alimentação dos dispositivos.</li>
+                        <li>Quando necessário, a alimentação dos instrumentos deve possuir condutores próprios.</li>
+                        <li>A referência de sinal e a blindagem devem ser tratadas conforme o projeto e as recomendações dos fabricantes.</li>
+                    </ul>
+
+                    <h5>Resistores de terminação e polarização</h5>
+                    <p>
+                        Em uma linha RS-485, resistores de terminação próximos
+                        à impedância característica do cabo (frequentemente
+                        120 Ω) são instalados nas duas extremidades físicas do
+                        barramento. Eles reduzem reflexões do sinal. Não se
+                        deve instalar terminação em todos os dispositivos.
+                    </p>
+                    <p>
+                        Resistores de polarização (bias ou fail-safe) mantêm a
+                        linha em um estado definido quando nenhum transmissor
+                        está ativo. Alguns equipamentos já possuem essa rede
+                        internamente. Verifique o manual para evitar múltiplas
+                        polarizações excessivas, que podem carregar o barramento.
+                    </p>
+
+                    <h5>Blindagem, aterramento e interferências</h5>
+                    <ul>
+                        <li>Utilize cabo apropriado e mantenha o par trançado ao longo do percurso.</li>
+                        <li>Separe o cabo de comunicação dos cabos de potência sempre que possível.</li>
+                        <li>Planeje a conexão da blindagem e o aterramento para evitar correntes indesejadas e laços de terra.</li>
+                        <li>Em instalações com diferenças de potencial entre áreas, avalie interfaces com isolação galvânica.</li>
+                        <li>Não confunda blindagem com condutor de referência de sinal: eles têm funções diferentes.</li>
+                    </ul>
+
+                    <h4>3. Enlace, endereçamento e acesso ao meio</h4>
+                    <h5>Modelo mestre-escravo</h5>
+                    <p>
+                        No modelo serial tradicional, o mestre controla o início
+                        das transações. Ele envia uma solicitação para um
+                        endereço específico e o escravo correspondente responde.
+                        Os outros escravos permanecem em silêncio, evitando que
+                        vários equipamentos respondam ao mesmo tempo.
+                    </p>
+                    <p>
+                        O endereço 0 é reservado para broadcast: o mestre pode
+                        enviar uma mensagem a todos os escravos, mas não recebe
+                        resposta individual. Os endereços individuais válidos
+                        dos escravos vão de 1 a 247. O número de equipamentos
+                        que pode ser ligado fisicamente ao barramento também
+                        depende da capacidade elétrica dos transceptores,
+                        repetidores e projeto da rede; não é determinado apenas
+                        pela faixa de endereços.
+                    </p>
+
+                    <h5>Silêncio entre quadros</h5>
+                    <p>
+                        O Modbus RTU não utiliza caracteres especiais de início
+                        e fim do quadro. A separação é identificada pelo tempo
+                        de silêncio na linha. Em taxas de até 19.200 bit/s,
+                        utiliza-se como referência um intervalo mínimo de
+                        3,5 tempos de caractere entre quadros e um intervalo
+                        máximo de 1,5 tempos de caractere entre bytes de um
+                        mesmo quadro. Para taxas superiores, o guia serial
+                        recomenda temporizações fixas de 1,75 ms e 750 µs,
+                        respectivamente.
+                    </p>
+
+                    <h5>Estrutura de uma mensagem RTU</h5>
+                    <p>
+                        A mensagem completa é chamada ADU (Application Data
+                        Unit) e contém o endereço, a unidade de dados do
+                        protocolo (PDU) e o CRC. A PDU contém o código de
+                        função e os dados da operação.
+                    </p>
+                    <div class="modbus-quadro">
+                        <div><strong>Endereço</strong><span>1 byte</span></div>
+                        <div><strong>Função</strong><span>1 byte</span></div>
+                        <div class="modbus-quadro-dados"><strong>Dados</strong><span>Quantidade variável</span></div>
+                        <div><strong>CRC</strong><span>2 bytes</span></div>
+                    </div>
+                    <ul>
+                        <li><strong>Endereço:</strong> identifica o escravo de destino.</li>
+                        <li><strong>Função:</strong> informa qual operação será executada.</li>
+                        <li><strong>Dados:</strong> podem conter endereço inicial, quantidade, valores ou informações de resposta.</li>
+                        <li><strong>CRC:</strong> verifica se o quadro foi recebido sem corrupção detectável.</li>
+                    </ul>
+
+                    <h5>CRC-16 do Modbus</h5>
+                    <p>
+                        O CRC-16 é calculado sobre todos os bytes do quadro,
+                        começando pelo endereço e terminando no último byte
+                        de dados. O campo CRC é transmitido com o byte menos
+                        significativo primeiro (low byte e depois high byte).
+                        O CRC detecta diversos erros de transmissão, mas não
+                        corrige os dados nem garante que toda alteração seja
+                        detectada.
+                    </p>
+
+                    <h4>4. Camada de aplicação: dados e registradores</h4>
+                    <p>
+                        O Modbus organiza os dados em quatro áreas lógicas.
+                        Cada área tem uma função e um tipo de acesso.
+                    </p>
+                    <div class="modbus-tabela-wrap">
+                        <table class="modbus-tabela">
+                            <thead><tr><th>Área</th><th>Tipo</th><th>Acesso usual</th><th>Função de leitura</th></tr></thead>
+                            <tbody>
+                                <tr><td>Coils</td><td>Bits de saída</td><td>Leitura e escrita</td><td>01 (0x01)</td></tr>
+                                <tr><td>Discrete Inputs</td><td>Bits de entrada</td><td>Somente leitura</td><td>02 (0x02)</td></tr>
+                                <tr><td>Input Registers</td><td>Registradores de entrada de 16 bits</td><td>Somente leitura</td><td>04 (0x04)</td></tr>
+                                <tr><td>Holding Registers</td><td>Registradores de 16 bits</td><td>Leitura e escrita</td><td>03 (0x03)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>
+                        Um registrador Modbus tem 16 bits. Valores maiores,
+                        como inteiros de 32 bits ou números em ponto flutuante
+                        IEEE 754, ocupam normalmente dois registradores
+                        consecutivos. A ordem dos bytes e das palavras (word
+                        order) pode variar conforme o fabricante, por isso é
+                        necessário consultar o mapa de registradores do aparelho.
+                    </p>
+                    <div class="modbus-aviso">
+                        <strong>Importante:</strong> referências como 40001,
+                        30001 ou 00001 aparecem em documentações para indicar
+                        áreas e endereços. Na mensagem Modbus, o endereço
+                        enviado é normalmente um deslocamento de base zero.
+                        Por isso, a referência apresentada no manual pode não
+                        ser igual ao número transmitido no quadro.
+                    </div>
+
+                    <h5>Principais códigos de função</h5>
+                    <div class="modbus-tabela-wrap">
+                        <table class="modbus-tabela">
+                            <thead><tr><th>Código</th><th>Nome</th><th>Operação</th></tr></thead>
+                            <tbody>
+                                <tr><td>0x01</td><td>Read Coils</td><td>Ler saídas digitais (bits)</td></tr>
+                                <tr><td>0x02</td><td>Read Discrete Inputs</td><td>Ler entradas digitais (bits)</td></tr>
+                                <tr><td>0x03</td><td>Read Holding Registers</td><td>Ler registradores de retenção</td></tr>
+                                <tr><td>0x04</td><td>Read Input Registers</td><td>Ler registradores de entrada</td></tr>
+                                <tr><td>0x05</td><td>Write Single Coil</td><td>Escrever uma única coil</td></tr>
+                                <tr><td>0x06</td><td>Write Single Register</td><td>Escrever um registrador</td></tr>
+                                <tr><td>0x0F</td><td>Write Multiple Coils</td><td>Escrever várias coils</td></tr>
+                                <tr><td>0x10</td><td>Write Multiple Registers</td><td>Escrever vários registradores</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h5>Respostas de exceção</h5>
+                    <p>
+                        Quando o escravo não consegue executar uma solicitação,
+                        pode responder com uma mensagem de exceção. O código
+                        de função da resposta é o código solicitado acrescido
+                        de 0x80. Os códigos mais conhecidos são:
+                    </p>
+                    <ul>
+                        <li><strong>01 — Illegal Function:</strong> função não suportada pelo dispositivo.</li>
+                        <li><strong>02 — Illegal Data Address:</strong> endereço de dado inválido.</li>
+                        <li><strong>03 — Illegal Data Value:</strong> valor ou quantidade inválida.</li>
+                        <li><strong>04 — Server Device Failure:</strong> falha interna ao tentar executar a operação.</li>
+                    </ul>
+
+                    <h4>5. Configuração, operação e desempenho</h4>
+                    <h5>Parâmetros seriais</h5>
+                    <p>
+                        Mestre e escravos precisam utilizar os mesmos parâmetros
+                        seriais. Os mais importantes são velocidade (baud rate),
+                        quantidade de bits de dados, paridade e bits de parada.
+                        Uma configuração bastante encontrada é 8E1: 8 bits de
+                        dados, paridade par (Even) e 1 bit de parada. Também
+                        existem configurações sem paridade, normalmente com
+                        dois bits de parada, conforme a especificação e o
+                        equipamento.
+                    </p>
+                    <ul>
+                        <li>Velocidades comuns incluem 9.600, 19.200, 38.400, 57.600 e 115.200 bit/s.</li>
+                        <li>O equipamento precisa estar configurado com os mesmos parâmetros do mestre.</li>
+                        <li>Uma velocidade maior reduz o tempo de transmissão, mas pode exigir cabo e instalação melhores e reduzir a distância prática.</li>
+                    </ul>
+
+                    <h5>Distância, varredura e tempo de resposta</h5>
+                    <p>
+                        Em RS-485, é comum encontrar referências de até cerca
+                        de 1.200 metros em condições adequadas, especialmente
+                        com velocidades mais baixas, cabo apropriado e
+                        terminação correta. Esse valor não é garantia para
+                        qualquer instalação: velocidade, qualidade do cabo,
+                        derivações, ruído e transceptores alteram o resultado.
+                    </p>
+                    <p>
+                        O mestre costuma realizar polling (varredura): consulta
+                        um escravo, aguarda a resposta e passa ao próximo. O
+                        tempo total do ciclo depende da quantidade de
+                        dispositivos, velocidade serial, tamanho das mensagens,
+                        tempo de resposta, timeouts e tentativas adicionais.
+                        Se um dispositivo não responder, o mestre pode aguardar
+                        o timeout e repetir a consulta, aumentando o ciclo.
+                    </p>
+                    <p>
+                        Por esse motivo, Modbus RTU é muito útil para leituras
+                        e comandos simples, mas não é normalmente a primeira
+                        escolha para sincronismo de movimento ou controle
+                        extremamente rápido que exige ciclos rígidos.
+                    </p>
+
+                    <h5>Posição na pirâmide da automação</h5>
+                    <p>
+                        O Modbus RTU aparece frequentemente na comunicação
+                        entre instrumentos e equipamentos de campo e o CLP.
+                        Assim, atende principalmente dispositivos dos níveis
+                        de campo e controle (níveis 0 e 1, conforme a forma
+                        de representar a pirâmide). O CLP pode disponibilizar
+                        os dados para sistemas supervisórios e camadas
+                        superiores por outras redes ou protocolos.
+                    </p>
+
+                    <h5>Segurança</h5>
+                    <p>
+                        O Modbus RTU tradicional não oferece autenticação de
+                        usuário nem criptografia nativa. Em uma rede sem
+                        proteção, um equipamento conectado pode tentar ler
+                        dados ou enviar comandos. Por isso, restrinja o acesso
+                        físico, separe redes de automação das redes corporativas,
+                        controle o acesso a conversores e gateways e utilize
+                        medidas de segurança compatíveis com a instalação.
+                    </p>
+
+                    <h4>6. Modbus ASCII: comparação com RTU</h4>
+                    <p>
+                        Modbus ASCII é outra modalidade serial da família
+                        Modbus. Em vez de transmitir cada byte diretamente em
+                        formato binário como o RTU, representa cada byte por
+                        dois caracteres hexadecimais ASCII. O quadro começa
+                        com o caractere dois-pontos (:) e termina com CR/LF
+                        (retorno de carro e avanço de linha). A verificação
+                        utiliza LRC, em vez de CRC-16.
+                    </p>
+                    <div class="modbus-tabela-wrap">
+                        <table class="modbus-tabela">
+                            <thead><tr><th>Característica</th><th>Modbus RTU</th><th>Modbus ASCII</th></tr></thead>
+                            <tbody>
+                                <tr><td>Representação</td><td>Bytes binários</td><td>Caracteres hexadecimais ASCII</td></tr>
+                                <tr><td>Início do quadro</td><td>Detectado pelo silêncio</td><td>Caractere ':'</td></tr>
+                                <tr><td>Fim do quadro</td><td>Silêncio entre quadros</td><td>CR/LF</td></tr>
+                                <tr><td>Verificação de erro</td><td>CRC-16</td><td>LRC</td></tr>
+                                <tr><td>Eficiência</td><td>Mais compacto e geralmente mais eficiente</td><td>Mais caracteres para transportar os mesmos dados</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>
+                        O formato ASCII permite intervalos maiores entre
+                        caracteres, historicamente útil em enlaces seriais
+                        mais lentos ou equipamentos que não conseguem manter
+                        um fluxo contínuo. Em contrapartida, transmite mais
+                        caracteres que o RTU para representar a mesma
+                        informação, tornando-se menos eficiente.
+                    </p>
+
+                    <h4>7. Exemplo prático: leitura de registradores (função 0x03)</h4>
+                    <p>
+                        Imagine que o mestre deseja ler três registradores
+                        Holding a partir do endereço lógico 0x006B do escravo
+                        de endereço 0x11. A solicitação RTU abaixo contém o
+                        endereço do escravo, a função 03, o endereço inicial,
+                        a quantidade de registradores e o CRC.
+                    </p>
+                    <div class="modbus-exemplo">
+                        <p><strong>Solicitação enviada pelo mestre</strong></p>
+                        <code>11 03 00 6B 00 03 76 87</code>
+                        <ul>
+                            <li><strong>11:</strong> endereço do escravo (17 decimal).</li>
+                            <li><strong>03:</strong> ler Holding Registers.</li>
+                            <li><strong>00 6B:</strong> endereço inicial 0x006B.</li>
+                            <li><strong>00 03:</strong> quantidade de três registradores.</li>
+                            <li><strong>76 87:</strong> CRC transmitido com byte baixo primeiro.</li>
+                        </ul>
+                    </div>
+                    <p>
+                        Suponha que o dispositivo responda com os valores
+                        0x022B, 0x0000 e 0x0064. A resposta terá um byte
+                        indicando o tamanho dos dados (seis bytes, pois são
+                        três registradores de 16 bits), seguido dos valores
+                        e do CRC:
+                    </p>
+                    <div class="modbus-exemplo">
+                        <p><strong>Resposta enviada pelo escravo</strong></p>
+                        <code>11 03 06 02 2B 00 00 00 64 C8 BA</code>
+                        <ul>
+                            <li><strong>11:</strong> endereço do escravo.</li>
+                            <li><strong>03:</strong> confirmação da função de leitura.</li>
+                            <li><strong>06:</strong> quantidade de bytes de dados.</li>
+                            <li><strong>02 2B:</strong> primeiro registrador (0x022B).</li>
+                            <li><strong>00 00:</strong> segundo registrador (0x0000).</li>
+                            <li><strong>00 64:</strong> terceiro registrador (0x0064).</li>
+                            <li><strong>C8 BA:</strong> CRC da resposta, byte baixo primeiro.</li>
+                        </ul>
+                    </div>
+                    <p>
+                        A análise de um quadro deve sempre seguir a ordem:
+                        endereço, função, campos de dados e verificação CRC.
+                        Depois de validar o CRC, o programa interpreta os
+                        registradores de acordo com o mapa de memória do
+                        equipamento. O significado físico dos valores
+                        (temperatura, tensão, corrente etc.) depende desse mapa.
+                    </p>
+
+                    <h4>8. Resumo: quando utilizar Modbus RTU?</h4>
+                    <ul>
+                        <li>Quando é necessário integrar instrumentos e equipamentos seriais de diferentes fabricantes.</li>
+                        <li>Quando uma comunicação simples, econômica e de baixa ou média velocidade atende à aplicação.</li>
+                        <li>Quando a instalação pode utilizar RS-485 para compartilhar um barramento entre vários dispositivos.</li>
+                        <li>Quando os dados não exigem sincronismo extremamente rápido ou recursos nativos de segurança avançada.</li>
+                    </ul>
+
+                    <h4>O que o diferencia do Modbus TCP?</h4>
+                    <p>
+                        O RTU utiliza comunicação serial, normalmente sobre
+                        RS-485, com quadros binários delimitados por silêncio
+                        e verificação CRC. O Modbus TCP utiliza Ethernet e
+                        TCP/IP, organiza a mensagem com o cabeçalho MBAP e
+                        não utiliza o CRC serial do RTU. A lógica de leitura
+                        e escrita dos dados é semelhante, mas o transporte
+                        e a estrutura da mensagem são diferentes.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>Modbus TCP</h3>
+                <p class="resumo-tecnologia">
+                    Modalidade da família Modbus que utiliza
+                    comunicação Ethernet baseada em TCP/IP.
+                </p>
+
+                <details>
+                    <summary>Entender como o Modbus TCP funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        Modbus TCP é uma versão do protocolo Modbus
+                        adaptada para redes Ethernet. Permite que
+                        equipamentos troquem dados por meio de
+                        conexões TCP/IP.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Um cliente envia uma solicitação a um servidor.
+                        O servidor responde com os valores solicitados
+                        ou executa a operação de escrita.
+                    </p>
+
+                    <p>
+                        O protocolo utiliza o cabeçalho MBAP para
+                        organizar as mensagens sobre TCP.
+                        A porta TCP tradicionalmente utilizada é 502.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza Ethernet e TCP/IP.</li>
+                        <li>Utiliza comunicação cliente-servidor.</li>
+                        <li>Utiliza a porta TCP 502.</li>
+                        <li>Organiza os dados em bobinas e registradores.</li>
+                        <li>É amplamente utilizado para integração de equipamentos.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        CLPs, medidores, supervisórios, computadores
+                        industriais e equipamentos conectados à Ethernet.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        Sua principal diferença em relação ao RTU
+                        é o transporte por Ethernet e TCP/IP.
+                        O Modbus TCP não deve ser confundido com
+                        PROFINET ou EtherCAT: utilizar Ethernet
+                        não significa possuir os mesmos mecanismos
+                        de tempo real.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>MQTT</h3>
+                <p class="resumo-tecnologia">
+                    Protocolo leve de mensagens utilizado para
+                    comunicação entre dispositivos e aplicações.
+                </p>
+
+                <details>
+                    <summary>Entender como o MQTT funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        MQTT significa Message Queuing Telemetry Transport.
+                        É um protocolo leve, bastante utilizado em
+                        aplicações de Internet das Coisas (IoT) e
+                        Internet Industrial das Coisas (IIoT).
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Seu funcionamento é baseado em publicação
+                        e assinatura. Os dispositivos publicam
+                        informações em tópicos e outros dispositivos
+                        ou aplicações assinam esses tópicos para
+                        receber os dados.
+                    </p>
+
+                    <p>
+                        Um componente chamado Broker recebe as
+                        publicações e encaminha as mensagens
+                        aos assinantes correspondentes.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Modelo Publish/Subscribe.</li>
+                        <li>Utiliza um Broker para distribuir mensagens.</li>
+                        <li>É um protocolo leve.</li>
+                        <li>Suporta níveis de qualidade de serviço (QoS).</li>
+                        <li>Pode utilizar TCP/IP e conexões seguras com TLS.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Telemetria, sensores conectados, monitoramento
+                        remoto, plataformas de nuvem e sistemas IIoT.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        Em vez de um cliente consultar diretamente
+                        outro equipamento, o MQTT utiliza um Broker
+                        para distribuir as mensagens. Isso facilita
+                        a comunicação entre vários sistemas.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>OPC UA</h3>
+                <p class="resumo-tecnologia">
+                    Arquitetura de comunicação industrial voltada
+                    à interoperabilidade e à organização de dados.
+                </p>
+
+                <details>
+                    <summary>Entender como o OPC UA funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        OPC UA significa Open Platform Communications
+                        Unified Architecture. É uma arquitetura
+                        desenvolvida para permitir que equipamentos
+                        e sistemas de diferentes fabricantes
+                        compartilhem informações.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        No modelo cliente-servidor, um servidor
+                        disponibiliza informações e um cliente
+                        pode consultar variáveis, receber notificações
+                        e executar serviços autorizados.
+                    </p>
+
+                    <p>
+                        Também existem mecanismos de publicação
+                        e assinatura, permitindo distribuir dados
+                        sem depender exclusivamente de consultas
+                        individuais.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Possui arquitetura independente de fabricante.</li>
+                        <li>Organiza dados por meio de modelos de informação.</li>
+                        <li>Oferece mecanismos de autenticação e segurança.</li>
+                        <li>Suporta comunicação cliente-servidor.</li>
+                        <li>Também possui mecanismos Publish/Subscribe.</li>
+                        <li>Pode utilizar TCP/IP e outras formas de transporte previstas na arquitetura.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Integração entre CLPs, sistemas SCADA,
+                        MES, servidores, aplicações industriais
+                        e plataformas de gestão.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        O OPC UA não é apenas um protocolo para
+                        ler registradores. Ele permite organizar
+                        informações com contexto, identificando
+                        o significado dos dados e sua relação
+                        com os equipamentos e processos.
+                    </p>
+                </details>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- MEIOS DE TRANSMISSÃO -->
+    <!-- ===================================== -->
+
+    <section class="grupo-sistemas" id="meios">
+
+        <div class="titulo-grupo">
+            <p class="etiqueta">GRUPO 06</p>
+            <h2>Meios e tecnologias de transmissão</h2>
+            <p>
+                Antes de existir a troca de mensagens, é necessário
+                um meio para transportar os sinais. As tecnologias
+                abaixo representam formas de conexão e transmissão,
+                e não protocolos industriais equivalentes ao Modbus,
+                PROFIBUS ou PROFINET.
+            </p>
+        </div>
+
+        <div class="carrossel-comparativo" data-carousel>
+            <div class="carrossel-topo">
+                <h3>Compare rapidamente</h3>
+                <span class="contador-carrossel"></span>
+            </div>
+
+            <div class="carrossel-faixa">
+
+                <article class="comparacao-card">
+                    <span>01</span>
+                    <h3>Ethernet</h3>
+                    <p>
+                        Tecnologia de rede cabeada que define
+                        como os dispositivos trocam quadros
+                        em uma rede local.
+                    </p>
+                    <small>Ênfase: comunicação em redes cabeadas.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>02</span>
+                    <h3>Fibra óptica</h3>
+                    <p>
+                        Utiliza luz para transmitir informações,
+                        permitindo longas distâncias e imunidade
+                        a interferências eletromagnéticas.
+                    </p>
+                    <small>Ênfase: transmissão por luz.</small>
+                </article>
+
+                <article class="comparacao-card">
+                    <span>03</span>
+                    <h3>Wi-Fi</h3>
+                    <p>
+                        Permite conectar dispositivos por ondas
+                        de rádio, sem a necessidade de um cabo
+                        de rede em cada equipamento.
+                    </p>
+                    <small>Ênfase: comunicação sem fio.</small>
+                </article>
+
+            </div>
+
+            <div class="controles-carrossel">
+                <button type="button" class="carrossel-anterior">‹</button>
+                <button type="button" class="carrossel-proximo">›</button>
+            </div>
+        </div>
+
+        <div class="tecnologias-lista">
+
+            <article class="tecnologia">
+                <h3>Ethernet</h3>
+                <p class="resumo-tecnologia">
+                    Tecnologia de rede utilizada para conectar
+                    dispositivos e transportar quadros de dados.
+                </p>
+
+                <details>
+                    <summary>Entender como a Ethernet funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        Ethernet é uma família de tecnologias
+                        de comunicação para redes locais cabeadas.
+                        É utilizada em computadores, switches,
+                        controladores e equipamentos industriais.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Os dispositivos enviam quadros Ethernet
+                        identificados por endereços MAC. Em redes
+                        modernas, switches encaminham os quadros
+                        para as portas correspondentes.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Utiliza padrões da família IEEE 802.3.</li>
+                        <li>Pode utilizar cabos de cobre ou fibra óptica.</li>
+                        <li>É comum utilizar conectores RJ45 em cobre.</li>
+                        <li>Permite diferentes velocidades de transmissão.</li>
+                        <li>É utilizada como base para diversas redes industriais.</li>
+                    </ul>
+
+                    <h4>O que a diferencia?</h4>
+                    <p>
+                        Ethernet é a tecnologia de rede subjacente.
+                        PROFINET, EtherNet/IP e Modbus TCP podem
+                        utilizar Ethernet, mas cada um define
+                        suas próprias regras de comunicação.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>Fibra óptica</h3>
+                <p class="resumo-tecnologia">
+                    Meio de transmissão que utiliza pulsos de luz
+                    para transportar informações.
+                </p>
+
+                <details>
+                    <summary>Entender como a fibra óptica funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        A fibra óptica é um meio físico formado
+                        por filamentos de vidro ou material plástico
+                        apropriado, capazes de conduzir sinais luminosos.
+                    </p>
+
+                    <h4>Multimodo e monomodo</h4>
+                    <p>
+                        A fibra multimodo permite diferentes caminhos
+                        de propagação da luz. É frequentemente utilizada
+                        em distâncias menores, como conexões internas
+                        de instalações.
+                    </p>
+
+                    <p>
+                        A fibra monomodo utiliza um núcleo menor
+                        e permite a propagação de um modo principal
+                        de luz, sendo adequada para distâncias maiores.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Transmite dados por sinais luminosos.</li>
+                        <li>É imune a interferências eletromagnéticas.</li>
+                        <li>Permite enlaces de longa distância.</li>
+                        <li>Possui versões multimodo e monomodo.</li>
+                        <li>Necessita de equipamentos ópticos compatíveis.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        Backbone de redes industriais, conexões
+                        entre prédios, interligação de switches
+                        e ambientes com forte interferência elétrica.
+                    </p>
+
+                    <h4>O que a diferencia?</h4>
+                    <p>
+                        Fibra óptica é um meio físico, não um protocolo.
+                        Ela pode transportar dados de diferentes
+                        tecnologias, desde que os equipamentos
+                        utilizem interfaces ópticas compatíveis.
+                    </p>
+                </details>
+            </article>
+
+            <article class="tecnologia">
+                <h3>Wi-Fi</h3>
+                <p class="resumo-tecnologia">
+                    Tecnologia de rede local sem fio que utiliza
+                    ondas de rádio para conectar dispositivos.
+                </p>
+
+                <details>
+                    <summary>Entender como o Wi-Fi funciona</summary>
+
+                    <h4>O que é e para que serve?</h4>
+                    <p>
+                        Wi-Fi é uma tecnologia de rede sem fio
+                        baseada na família de padrões IEEE 802.11.
+                        Permite que dispositivos troquem dados
+                        sem uma conexão física individual por cabo.
+                    </p>
+
+                    <h4>Como funciona a comunicação?</h4>
+                    <p>
+                        Os equipamentos se conectam a um ponto
+                        de acesso, que encaminha o tráfego para
+                        a rede local. A comunicação utiliza
+                        ondas de rádio em faixas de frequência
+                        como 2,4 GHz, 5 GHz e 6 GHz, conforme
+                        o padrão e os equipamentos.
+                    </p>
+
+                    <h4>Características técnicas</h4>
+                    <ul>
+                        <li>Comunicação sem fio.</li>
+                        <li>Baseada na família IEEE 802.11.</li>
+                        <li>Utiliza pontos de acesso e clientes.</li>
+                        <li>Depende de cobertura, interferências e qualidade do sinal.</li>
+                        <li>Necessita de planejamento de segurança e rede.</li>
+                    </ul>
+
+                    <h4>Onde é utilizado?</h4>
+                    <p>
+                        IHMs móveis, tablets industriais, coletores
+                        de dados, monitoramento e acesso a redes
+                        locais sem cabeamento individual.
+                    </p>
+
+                    <h4>O que o diferencia?</h4>
+                    <p>
+                        Wi-Fi define uma forma de conexão sem fio.
+                        Ele não é, por si só, um protocolo de
+                        automação determinístico. Sua utilização
+                        em controle crítico exige análise cuidadosa
+                        da aplicação e da infraestrutura.
+                    </p>
+                </details>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="resumo-final">
+        <h2>O que você deve guardar?</h2>
+
+        <p>
+            Redes industriais não são todas iguais. Algumas foram
+            criadas para atualizar entradas e saídas rapidamente,
+            outras para conectar instrumentos de processo, outras
+            para integrar sistemas e compartilhar informações.
+        </p>
+
+        <div class="resumo-final-grid">
+            <div>
+                <strong>PROFIBUS DP</strong>
+                <p>Comunicação com periféricos e dispositivos de campo.</p>
+            </div>
+
+            <div>
+                <strong>PROFIBUS PA</strong>
+                <p>Instrumentação de processos e alimentação pelo barramento.</p>
+            </div>
+
+            <div>
+                <strong>Modbus RTU</strong>
+                <p>Comunicação serial simples e amplamente utilizada.</p>
+            </div>
+
+            <div>
+                <strong>Modbus TCP</strong>
+                <p>Comunicação Modbus por Ethernet e TCP/IP.</p>
+            </div>
+
+            <div>
+                <strong>PROFINET</strong>
+                <p>Ethernet industrial com recursos de tempo real.</p>
+            </div>
+
+            <div>
+                <strong>EtherCAT</strong>
+                <p>Comunicação rápida e sincronização de dispositivos.</p>
+            </div>
+
+            <div>
+                <strong>IO-Link</strong>
+                <p>Comunicação ponto a ponto com sensores e atuadores.</p>
+            </div>
+
+            <div>
+                <strong>OPC UA e MQTT</strong>
+                <p>Integração, compartilhamento e distribuição de dados.</p>
+            </div>
+        </div>
+    </section>
+
+<section class="conversor" id="conversor">
+    <div class="conversor-container">
+
+        <span class="etiqueta">FERRAMENTA INTERATIVA</span>
+        <h2>Conversor de Bases Numéricas</h2>
+
+        <p>
+            Converta números entre os sistemas decimal,
+            binário e hexadecimal.
+        </p>
+
+        <div class="conversor-campo">
+            <label for="tipo-conversao">Tipo de conversão</label>
+
+            <select id="tipo-conversao">
+                <option value="decimal-binario">Decimal → Binário</option>
+                <option value="binario-decimal">Binário → Decimal</option>
+                <option value="decimal-hexadecimal">Decimal → Hexadecimal</option>
+                <option value="hexadecimal-decimal">Hexadecimal → Decimal</option>
+                <option value="binario-hexadecimal">Binário → Hexadecimal</option>
+                <option value="hexadecimal-binario">Hexadecimal → Binário</option>
+            </select>
+        </div>
+
+        <div class="conversor-campo">
+            <label for="numero-conversao">Número</label>
+
+            <input
+                type="text"
+                id="numero-conversao"
+                placeholder="Ex.: 1234"
+                autocomplete="off"
+            >
+        </div>
+
+        <button type="button" id="btn-converter">
+            Converter
+        </button>
+
+        <div class="conversor-resultado">
+            <span>Resultado</span>
+            <strong id="resultado-binario">---</strong>
+        </div>
+
+        <p id="erro-conversao" class="erro-conversao"></p>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    By Deivid &copy; &trade;
+</footer>
+
+</body>
+</html>
